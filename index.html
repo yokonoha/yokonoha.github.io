@@ -53,12 +53,10 @@ window.addEventListener('DOMContentLoaded', () => {
 
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>横茶横葉のサイト | 横茶横葉からのお知らせ・ポスト・最新ソフトウェア情報はこちらから</title>
+  <title>横茶横葉のサイト | 横茶横葉からのお知らせ・ポスト・最新情報はこちらから</title>
   <meta name="description"
-    content="横茶横葉のサイトへようこそ! ここは横茶横葉のサイト、題して「横茶横葉のサイト」です。 横茶横葉からファイルを受け取りたい方はContents Delivery機能をご利用いただけます。二次創作活動成果物もこちらから">
+    content="横茶横葉のサイトへようこそ! ここは横茶横葉のサイト、題して「横茶横葉のサイト」です。 横茶横葉からのお知らせを掲載しています。">
   <meta name="keywords" content="横茶横葉, サイト, お知らせ, 最新情報">
-  <meta name="system-status" content="横茶横葉のサイト- 開放中"
-    data-detail="|| メンテナンス:完了 || サイト内スクリプト: 異常報告無し || Contents Delivery システムステータス: 受付中 || アクセス障害履歴(Weekly): 無し">
   <link rel="stylesheet" href="fsoverride.css">
 
 
@@ -177,199 +175,15 @@ body.daytime-theme {
 
   <main class="container">
     <section class="main">
-      <div class="W">
-         <div class="containerz">
-    <div class="subtitle"></div>
-
-    <div class="countdown">
-      <div class="unit">
-        <div class="number" id="days">000</div>
-        <div class="label">日</div>
-      </div>
-
-      <div class="unit">
-        <div class="number" id="hours">00</div>
-        <div class="label">時間</div>
-      </div>
-
-      <div class="unit">
-        <div class="number" id="minutes">00</div>
-        <div class="label">分</div>
-      </div>
-
-      <div class="unit">
-        <div class="number" id="seconds">00</div>
-        <div class="label">秒</div>
-      </div>
-    </div>
-
-    <div id="message"></div>
+<div class="oshiraseredbar">
+  横茶横葉のサイト及び管理人の横茶横葉は、2026年末をもって活動を終了しました。<br>これまでご利用いただきまして、誠にありがとうございました。<br>
+  ソフトウェアサポート期間:2026/10/15～2026/12/31(終了済み)
+  
   </div>
-  <style>
-
-    .containerz {
-      margin: 0;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      background-color: #3c5db8f6;
-      color: white;
-      font-family: Arial, sans-serif;
-      text-align: center;
-    }
-
-    h1 {
-      font-size: clamp(28px, 6vw, 48px);
-      margin-bottom: 15px;
-    }
-
-    .subtitle {
-      color: #b8c8e8;
-      font-size: 18px;
-      margin-bottom: 35px;
-    }
-
-    .countdown {
-      display: flex;
-      justify-content: center;
-      gap: 15px;
-      flex-wrap: wrap;
-    }
-
-    .unit {
-      background: rgba(255,255,255,0.1);
-      border: 1px solid rgba(255,255,255,0.2);
-      border-radius: 2px;
-      padding: 20px 15px;
-      min-width: 100px;
-      backdrop-filter: blur(10px);
-    }
-
-    .number {
-      font-size: clamp(35px, 7vw, 60px);
-      font-weight: bold;
-      color: #ffc21c;
-      font-variant-numeric: tabular-nums;
-    }
-
-    .label {
-      font-size: 15px;
-      color: #d0dcf5;
-      margin-top: 8px;
-    }
-
-    #message {
-      margin-top: 35px;
-      font-size: 22px;
-      font-weight: bold;
-    }
-  </style>
-  <script>
-
-    const target = new Date("2027-01-01T00:00:00+09:00").getTime();//JTC!
-
-    function updateCountdown() {
-      const now = Date.now();
-      const diff = target - now;
-
-      if (diff <= 0) {
-        document.getElementById("days").textContent = "000";
-        document.getElementById("hours").textContent = "00";
-        document.getElementById("minutes").textContent = "00";
-        document.getElementById("seconds").textContent = "00";
-        document.getElementById("message").textContent =
-          "新年あけましておめでとうございます! そして、2027年まで「横茶横葉のサイト」を支えてくださいまして誠にありがとうございました!  あなたにとって最高の一年となりますように。";
-        return;
-      }
-
-      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
-      const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
-      const minutes = Math.floor((diff / (1000 * 60)) % 60);
-      const seconds = Math.floor((diff / 1000) % 60);
-
-      document.getElementById("days").textContent =
-        String(days).padStart(3, "0");
-
-      document.getElementById("hours").textContent =
-        String(hours).padStart(2, "0");
-
-      document.getElementById("minutes").textContent =
-        String(minutes).padStart(2, "0");
-
-      document.getElementById("seconds").textContent =
-        String(seconds).padStart(2, "0");
-    }
-
-    updateCountdown();
-    setInterval(updateCountdown, 1000);
-  </script>
-      </div>
-      <div class="I">
-      <h3>[重要] ソフトウェアサポート終了日を迎えました</h3>
-        <p>現在公開中の一部ソフトウェア・Webアプリを除いた全てのプログラムのサポートを予告通り本日にて終了させていただくことになりました。</p>
-        <p>当サイトに関しましても近日中に継続管理を終了する見込みです。8年間誠にありがとうございました。</p>
-        <p><small>2026年12月31日</small></p>
-      </div>
-      <div class="F" id="cntd" style="z-index: 1000;">
-        <a href="./index.html" class="hd" id="hd3">ボタンが見切れてしまう場合はここをクリック</a>
-        <p>パスワードを貰った方はコチラへ↓</p>
-        <h2 style="color: yellowgreen;"><span style="color: rgb(78, 224, 205);">Contents</span> Delivery <br><span
-            style="color:white;"><small>ファイルロッカー検索</small></span></h2>
-        <p>横茶横葉からファイル/URLへのパスワードを受け取った方はこちらへ入力すると、預かっているファイル/URLを探してきてくれます。</p>
-        <p style="color: red;">「Contents Delivery」サービスは2026/12/31を持ちまして終了致します。</p>
-        <div style="display: flex;">
-          <input type="password" id="delibox" placeholder="パスワードを入力..."
-            style="flex: 1;padding: 8px;border: 1px solid #ccc;border-radius: 6px;background: #fff;color: #111;font-size: 0.95rem;">
-          <button onclick="moveToPage()"
-            style="padding: 8px 10px;border-radius: 6px;border: 1px solid #bbb;background: #eee;cursor: pointer;font-size: 0.95rem;">ファイル/URLを検索する</button>
-        </div>
-        <a href="#" id="mv2"><img src="./trademark.png" style="width: 50vw; display:none;  max-width: 850px;" id="mv21"
-            alt="ファイルが見つかりました!"></a>
-        <p><small>Rev.2.6</small></p>
-        <a href="./index.html" class="hd" id="hd5">当サイトを閲覧</a>
-      </div>
-
-      <h2>Pick UP!</h2>
-
-      <div id="pickup-container"></div>
-      </div>
-
-
-
-
-
-<!--
-<script>
-  const iframe = document.getElementById("frm");
-
-iframe.onload = () => {
-  const doc = iframe.contentDocument;
-
-  doc.querySelectorAll("a").forEach(a => {
-    a.target = "_blank";
-    a.rel = "noopener noreferrer";
-  });
-};
-
-</script>
-<script>
-  const iframe2 = document.getElementById("frm2");
-
-iframe2.onload = () => {
-  const doc2 = iframe2.contentDocument;
-
-  doc2.querySelectorAll("a").forEach(a => {
-    a.target = "_blank";
-    a.rel = "noopener noreferrer";
-  });
-};
-
-</script>
-  -->
-      <h2>Latest News!</h2>
+      <h2>お知らせ</h2>
       <div class="T">
-        <h2>[EOS] サービスを終了するソフトと今後も利用可能なソフトについて</h2>
-        <p>横茶横葉のサイト活動終了に伴い、ソフトウェアのサービスサポートを2026年末にて全て終了いたします。<br>
+        <h2>サービス終了済みのソフトと今後も利用可能なソフトについて</h2>
+        <p>横茶横葉のサイト活動終了に伴い、ソフトウェアのサービスサポートを2026年末にて全て終了いたしました。<br>
         しかし、MinatsukiTone, Yokoha Inspector, Hokari Inspector, FSWrite Web版, FSoverrideを含む一部のソフト・サービスは、活動の終了に関わらず今後も利用可能とする予定です。<br>
           今後は全てのサポートを行うことは出来ませんが、ソフトウェアの利用は可能です。<br>また、MinatsukiTone・FSwrite Web版は、今後もアップデートを行う予定です。<br>詳しくは以下のリンクをご覧ください。</p>
 
@@ -382,7 +196,7 @@ iframe2.onload = () => {
         <p>MinatsukiToneは、本サイト閉鎖後も引き続き利用可能となる予定です。ぜひお試しください!!</p>
       </div>
             <div class="F">
-        <h2>[NEW ARRIVAL] 最終の新規ソフトウェアを公開しました (続報)</h2>
+        <h2>【掲載中】 Hokari Inspector [3DCGArts Edition]</h2>
         <img src="./hkrscrst.png" alt="Hokari Inspector" style="width: 50%;">
         <p>初心者でもノートPCのバッテリーの健康度を簡単に確認できるPCバッテリー診断ツール「Yokoha Inspector」の派生ソフト「Hokari Inspector [3DCGArts Edition]」11/25より公開中です。<br>
         <br>本ソフトはサイト「ららられれのお部屋」のキャラクター、「須摩ほかり」とのMix企画です。<br>
@@ -392,7 +206,7 @@ iframe2.onload = () => {
         <a href="https://yokonoha.github.io/yokohainspector.html#mix-project" style="color: #12f32a;">[Mixセクション] Yokoha Inspector ソフトウェア特設サイト</a>
       </div>
       <div class="F">
-        <h2>[NEW ARRIVAL] 最終の新規ソフトウェアを公開しました</h2>
+        <h2>【掲載中】 Yokoha Inspector</h2>
         <img src="./screenshot.png" alt="Yokoha Inspector" style="width: 50%;">
         <p>初心者でもノートPCのバッテリーの健康度を簡単に確認できるPCバッテリー診断ツール「Yokoha Inspector」を11/18より公開中です。<br>
         但し、2027年より活動を順次終了する関係上、サポートは行われません。<br>
@@ -402,7 +216,7 @@ iframe2.onload = () => {
       </div>
 
           <div class="T">
-<h2>[<span style="color: teal;">固定</span> 重要なお知らせ] OSS公開一部終了のお知らせ</h2>
+<h2>[重要なお知らせ] OSS公開一部終了のお知らせ</h2>
 <p>2027年より各種成果物管理を縮小する関係上、誠に申し訳ございませんが、当サイト製作のオープンソースソフトウェアおよびそのソースコードの公開を順次終了させていただきます。
 <br>影響を受けるソフトウェアは、代読くん, Caffeine Movie, TimesysRe, splmgr, vvconnect, CaffeineAppsSuitesなどです。
 <br>公開終了後はソースコードの閲覧・ダウンロードができなくなります。(突然のご報告となってしまいましたため、2026年12月までに電子メールにてご連絡いただいた方には個別にソースコードへのアクセスやパッケージの再ダウンロード等のご案内を差し上げます[一部対応できない場合がございます。ご容赦ください。])
@@ -413,14 +227,14 @@ iframe2.onload = () => {
 <small>2026/11/05</small>
 </div>  
     <div class="T">
-<h2>[<span style="color: teal;">固定</span> 重要なお知らせ] サイトサービス一部終了のお知らせ・独自ライセンス体系終了のお知らせ</h2>
+<h2>[重要なお知らせ] サイトサービス一部終了のお知らせ・独自ライセンス体系終了のお知らせ</h2>
 <p>2026年11月より、当サイト関連サイト運用状況確認サービス「横茶横葉のサイトシステムステータスモニター」、YOKOSTA、アプリ更新確認ページのサービスを終了いたします。<br>また、当サイトの独自ライセンス体系も終了し、今後はオープンソースライセンスに統一されます。
   <br>旧ライセンス条文に従って利用されていた方は今後も同様のライセンス条文を適用したままでご活用いただけます。これまでご利用いただきありがとうございました。
 </p>
 <small>2026/10/30</small>
 </div>  
 <div class="A">
-<h2>[<span style="color: teal;">固定</span> 重要なお知らせ] 2026年以前のスマートフォン向けアプリのサポート終了について</h2>
+<h2>[重要なお知らせ] 2026年以前のスマートフォン向けアプリのサポート終了について</h2>
 <p>この度、諸事情により、公開を終了しているCoffeeLiteや横葉あとらす、また昨年サポートを終了致しましたCoffeeブラウザーなど、横茶横葉のサイトまたは以前のサイトにて配布を行っていたアプリのサービスを完全に終了することとなりました。</p>
 <p>今後新たなスマートフォン向けアプリを公開する場合は、横茶横葉のサイトではなくOSにプリインストールされているアプリストアへの掲載を予定しています。そのため、それぞれのアプリに搭載されていたAPP-SV式のアップデート機能(自己アップデート機能)は廃止され、アプリストアから更新を行う方式へ変更予定です。</p>
 <p>サポートの完全終了日時は、2026年12月31日 です。新規インストール・自動アップデート機能は現在配信を停止しているため行うことはできません。また、既にご利用になられている方に関しましてもこの期日を過ぎると利用停止信号が通信サーバーから送信される関係上、アプリの起動も不可能となる場合があります。</p>
@@ -428,25 +242,6 @@ iframe2.onload = () => {
 <br>
 <small>2026/10/08</small>
 </div>
-<div class="T">
-<h2>[Tips!] MinatsukiTone 活用のススメ</h2>
-<p>MinatsukiToneは、Webアプリとなっているため、ブラウザ機能を使用して同期歌詞の翻訳が可能です!</p>
-<p>英語の歌詞データでも、日本語翻訳してくれるため音楽鑑賞がより豊かに! 広告なし&amp;無料ですのでぜひご利用ください～。</p>
-<small>2026/10/19</small>
-</div>
-<div class="N">
-<h2>MinatsukiTone Rev.6.0公開</h2>
-<p>大型のアップデートを2026/09/06より公開いたしました。歌詞表示機能が強化され、表示枠の移動の実施と独自パーサーによるFLACファイルの歌詞データ表示を実現しました!</p>
-<p>PWAをお使いの方は二回目の起動時に自動で更新されます。<br>さらに新機能が追加されたMinatsukiToneをぜひご利用ください!</p>
-<small>2026/09/06</small>
-</div>
-
-    <h2>管理している他の外部サイト</h2>
-      <p style="margin-top: -40px;">横茶横葉のサイト管理人が製作・保守しているサイトに関する詳細は以下の記事ページにてご確認いただけます。</p>
-      <div class="T">
-         <a href="./blog/10.html" style="color: #12f32a;">管理中のサイト一覧 - 横葉ノート</a>
-      </div>
-     
     </section>
     
     <div class="sidebar">
@@ -459,7 +254,7 @@ iframe2.onload = () => {
 
       <div class="sidebar-box">
         <h3>サイトシステムバージョン</h3>
-        <button onclick="admindiv()" style="background-color: white;">Rev.18.0 (Last Modified:2026/11/25)</button>
+        <button onclick="admindiv()" style="background-color: white;">Rev.19.0LST (Last Modified:2027/01/01)</button>
         <div class="F" id="hd" style="display:none;">
           <h3>管理者向け操作画面</h3>
           <input type="text" id="searchQuery" placeholder="Type an AdminPass">
@@ -467,12 +262,6 @@ iframe2.onload = () => {
         </div>
       </div>
 
-      <div class="sidebar-box">
-       
-
-        <a href="https://x.com/yokocha_yokoha"><img src="./mbnr (2).png" style="width:29vw; max-width:150px;"
-            alt="SNSバナー"></a> 
-      </div>
       <div class="sidebar-box">
         <p> ローカル時刻 by <a href="https://github.com/yokonoha/timesysre">TimesysRe</a></p>
         <p><span id="year"></span>/<span id="month"></span>/<span id="date"></span> <span id="day"></span></p>
@@ -498,51 +287,11 @@ iframe2.onload = () => {
         <p><small>2026/09/11</small></p>
       </div>
 
-      <div id="ua-board" class="sidebar-box">
-        <div style="font-weight: bold; margin-bottom: 4px; border-bottom: 1px solid rgba(255,255,255,0.2); padding-bottom: 2px;">お使いのブラウザのユーザーエージェントをお知らせ！</div>
-        <div id="ua-content">検査中...</div>
-        <div id="appendix"></div>
-      </div>
-
-      <script>
-        (function() {
-          const ua = navigator.userAgent;
-          document.getElementById('ua-content').textContent = ua;
-
-          if (ua.includes("offee/")) {
-            document.getElementById('appendix').textContent = "おや？これは珍しいですね、横茶横葉謹製 Coffeeブラウザですね！ 申し訳ございませんが、公式サポートはどのバージョンも切れておりますのでご利用はお控えくださいませ!";
-          } else if (ua.includes("affeine")) {
-            document.getElementById('appendix').textContent = "このUAは... 横茶横葉謹製 ReCaffeine系のブラウザですね！使ってくれてありがと〜！";
-          } else if (ua.includes("oid.yb")) {
-            document.getElementById('appendix').textContent = "閲覧ありがとうございます！余計なお世話ですが、お使いのブラウザはwebviewベースで、恐らくファイルのダウンロード機能が不十分..?(2026.2時点)かなと思います〜。(blobタイプのダウンロード不能)ご利用の際はお気をつけて...";
-          } else if (ua.includes("ndroid")) {
-
-            
-              document.getElementById('appendix').textContent = "スマホからの閲覧ありがとうございます〜　しかも当サイト管理人が好きなOSから見てくれてるなんて嬉しいです！";
-            
-          } else if (ua.includes("iPh")) {
-            document.getElementById('appendix').textContent = "スマホからの閲覧ありがとうございます〜　デザインが光る、カッコいいスマホですね！";
-          } else if (ua.includes("indo")) {
-            document.getElementById('appendix').textContent = "PCからの閲覧ありがとうございます!";
-          } else if (ua.includes("ac O")) {
-            document.getElementById('appendix').textContent = "閲覧頂きありがとうございます！ タブレット..? いや、パソコン..ですか? どちらにしてもステキなデザインのデバイスをお使いなんですね！";
-          } else if (ua.includes("inux")) {
-            document.getElementById('appendix').textContent = "おや？これは珍しい! このOSはロマンがありますよね〜 いろんなの試したいですよね!";
-          } else {
-            document.getElementById('appendix').textContent = "閲覧ありがとうございます〜";
-          }
-
-          if (ua.includes("bot") || ua.includes("rchive")) {
-            document.getElementById('appendix').textContent = "あ？えっと、もしかして人間ではなくてボットちゃん？こんにちは！当サイト管理人、横茶横葉と申します〜。クローリングご苦労様です。あ、勝手なWebアーカイブへの登録だけはやめてね...困っちゃいます。";
-          }
-        })();
-      </script>
-
       <div class="sidebar-box">
         <h3>サイト管理人について</h3>
         <p><ruby>横茶横葉<rt>よこちゃよこは</rt></ruby>/<ruby>Y.Yokoha<rt>YokochaYokoha</rt></ruby></p>
-        <p>2020年に最初のサイトを設置しましたが、2024年にこのyokonoha.github.ioへHPを移動しました!</p>
-        <p>2026年8月に活動を縮小し、現在は新しいソフトウェアの製作ではなく、既存ソフトウェアのメンテナンス・更新作業をメインに行っています。</p>
+        <p>2024年にこのyokonoha.github.ioへHPを移動しました!</p>
+        <p>2026年8月に活動を縮小、2026年末にて活動を終了しました。</p>
         <button onclick="unveil()">Details</button>
         <div class="W" style="display: none;" id="rrreebx">
 <img src="https://rarararere.pages.dev/res/hn3dwithsgnofrarararere.png" alt="挿絵" style="max-width:30%; height:auto; display:block; margin: 10px 0; min-width: 120px;"><p style="color:white;">アクセスいただき、<br>ありがとうございます!</p>
@@ -564,144 +313,27 @@ iframe2.onload = () => {
       </div>
       <div class="sidebar-box">
         <h3>おすすめ製作アプリ</h3>
-        <a href="./dictation.html">日本語ボイス文字起こし</a><br>
         <a href="./yokohainspector.html">
         <img alt="Yokoha Inspector パソコンのバッテリー劣化度を判定 どれくらい使い込んだかがすぐわかる!PCジャンカーも使える検品ツール! 無償のオープンソースソフトウェアです" src="./ykhinsbnr.png" style="width: 100%; max-width: 300px; height: auto;">
       </a>
       <a href="https://yokonoha.github.io/yokohainspector.html#mix-project">
         <img alt="Hokari Inspector PCのバッテリー検品ソフト featuring Hokari Suma! Hokari Suma is copyrighted by RararaRere (@Rarararere1)." src="./hkrinsbnr.png" style="width: 100%; max-width: 300px; height: auto;">
       </a>
-      <h3>外部関連リンク</h3>
-      <a href="./circuit.html">
-        <img alt="The CoffeeUI Recreation Project HP" src="./cui.png" style="width: 100%; max-width: 300px; height: auto;">
-      </a>
-        <a href="https://rarararere.github.io" target="_blank" rel="noopener noreferrer">
-          <img alt="Banner of R.R" src="./rr.png" style="width: 100%; max-width: 300px; height: auto;">
-        </a>
+
+
     </div>
   </main>
 
   <footer>
     <h3>横茶横葉のサイト<br><small>The Site of Y.Yokoha</small></h3>
-    <p>&copy; 2026 Y.Yokoha All rights reserved.</p>
+    <p>&copy; 2026-2027 Y.Yokoha All rights reserved.</p>
     <a href="https://yokonoha.github.io/readme">
       <p>利用規約/Terms of Services</p>
     </a>
-    <p><small>Thanks for All Visitors & Contributors!</small></p>
+    <p><small>Thanks for 8 wonderful years!</small></p>
     <p>このサイトは<a href="https://github.com/yokonoha/FSLinear">FSLinear</a>のスタイルを一部使用しています。</p>
   </footer>
-  
 
-  <script>
-    const p = new URLSearchParams(location.search);
-    if (p.get('cdusr') === '1') {
-      document.getElementById("cdhide").style.display = "block";
-      document.getElementById("hd5").style.display = "block";
-      document.body.style.overflow = 'hidden';
-      document.getElementById("cntd").style.position = "absolute";
-      document.getElementById("cntd").style.overflowY = "scroll";
-      document.getElementById("cntd").style.maxHeight = "50vh";
-      document.getElementById("hd1").style.display = "none";
-      document.getElementById("hd2").style.display = "none";
-      document.getElementById("hd3").style.display = "block";
-    }
-
-    document.getElementById("gohome").addEventListener("click", () => {
-      window.location.href = "https://yokonoha.github.io";
-    });
-  </script>
-
-  <script>
-    (function(){
-      const templates = [
-        {
-          title: "本日のおしながき!",
-          name: "TimesysRe",
-          description: [
-            "ローカル時刻表示ライブラリ。",
-            "当サイトの時刻表示に使用してます!!  ライセンスは、ありません!! 誰でも制約なしに使えるパブリックなスクリプト!!!!"
-          ],
-          link: "https://github.com/yokonoha/timesysre",
-          linkText: "コードを見る",
-          img: "",
-          contributors: "横茶横葉"
-        },
-        {
-          title: "本日のおしながき!",
-          name: "lvchk(レベルチェック)",
-          description: [
-            "PCで再生中の音のデシベル数を計測するソフトです。",
-            "タスクバーに張り付くようになってます! もしよろしければダウンロードしてみて下さいね!(無料&オープンソース)"
-          ],
-          link: "https://github.com/yokonoha/lvchk",
-          linkText: "lvchk -Simple dB cheker widget for PC(GitHub)",
-          contributors: "横茶横葉"
-        },
-       {
-          title: "本日のおしながき!",
-          name: "Yokoha Inspector",
-          description: [
-            "ノートPCのバッテリー劣化度合いをA~Fランク評価するフリーソフトです。",
-            "ノートPCの買い替え時期の検討・中古PCジャンカー(中古PCを漁るのが好きなわたしみたいなひとのこと) の検品作業に一役買います♪"
-          ],
-          link: "https://yokonoha.github.io/yokohainspector.html",
-          linkText: "Yokoha Inspector -ノートPC バッテリー診断ツール-",
-          img: "./screenshot.png",
-          contributors: "横茶横葉"
-        },
-        {
-          title: "本日のおしながき!",
-          name: "FSWrite Web版",
-          description: [
-            "知識ゼロでも!どなたでも! サイト・ブログが作れる!ついでにデザイン・スマホ対応化も勝手にやってくれちゃう。",
-            "単一HTMLファイルを作ってくれる便利なサイトメーカーです。インストールは不要だよっ!! 試してみてね!"
-          ],
-          link: "https://fswrite.pages.dev/",
-          linkText: "FSWrite Web版 - 誰でもブラウザ上で無料で簡単にWebサイトを作れる! FSoverrideCSSベースのHTML作成ツール",
-          img: "./fswritetest.png",
-          contributors: "横茶横葉"
-        },
-        {
-          title: "本日のおしながき!",
-          name: "MinatsukiTone",
-          description: [
-            "MinatsukiToneは歌詞表示対応の音楽プレイヤーです。",
-            "インストール不要で誰でもブラウザですぐに使えるよ!"
-          ],
-          link: "https://minatsuki.pages.dev",
-          linkText: "使ってみる(サービス特設サイト)",
-          contributors: "横茶横葉,Mikan"
-        },
-        {
-          title: "本日のおしながき!",
-          name: "Anzu dB(杏子デシベル!)",
-          description: [
-            "当サイトで過去に公開していたWebゲームに登場したキャラクター唐桃杏子(からももあんず)のアホ毛が踊る!",
-            "無料でオープンソースなデスクトップデシベルメーターウィジェットです。飾りにどーぞ!"
-          ],
-          link: "https://github.com/yokonoha/AnzudB",
-          linkText: "配布サイトへ(GitHub)",
-          contributors: "横茶横葉,Mikan"
-        }
-      ];
-
-      const out = document.getElementById('pickup-container');
-      if(!out) return;
-      const idx = Math.floor(Math.random() * templates.length);
-      const t = templates[idx];
-
-      let html = '<div class="G">';
-      html += `<h2 style="color: rgb(73, 108, 155);">${t.title}</h2>`;
-      if(t.img) html += `<img src="${t.img}" alt="${t.name}" style="width:100%;max-width:400px;display:block;margin-bottom:8px;">`;
-      html += `<p><b>${t.name}</b></p>`;
-      t.description.forEach(line => { html += `<p>${line}</p>`; });
-      if(t.link) html += `<a href="${t.link}">${t.linkText || t.link}</a><br>`;
-      html += `<p><small>Developer&Contributors: ${t.contributors || ''}</small></p>`;
-      html += '</div>';
-
-      out.innerHTML = html;
-    })();
-  </script>
 
   <script src="./acnt.js"></script><!--Admin Controler-->
   <script src="timesysre.js"></script>
